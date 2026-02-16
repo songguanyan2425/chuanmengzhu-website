@@ -5,24 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>串盟主 · 金标食材 | 专业烧烤食材源头工厂 | 0保水真材实料</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     <header>
         <nav class="navbar">
             <div class="container">
                 <div class="logo">
-                    <h1>串盟主 · 金标食材</h1>
+                    <h1><i class="fas fa-fire"></i> 串盟主 · 金标食材</h1>
                 </div>
                 <ul class="nav-menu">
                     <li><a href="#home">首页</a></li>
+                    <li><a href="#products">产品中心</a></li>
                     <li><a href="#standards">八大金标准</a></li>
                     <li><a href="#factory">工厂实力</a></li>
                     <li><a href="#contact">联系我们</a></li>
                 </ul>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+                <div class="nav-actions">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
                 </div>
             </div>
         </nav>
@@ -33,7 +41,25 @@
             <h2>真材实料 · 健康绿色</h2>
             <h1>串盟主 · 金标食材，源头工厂直供</h1>
             <p>八大金标准，只做让顾客放心的好食材</p>
-            <a href="#contact" class="cta-button">立即咨询合作</a>
+            <div class="hero-buttons">
+                <a href="#products" class="cta-button primary">浏览产品</a>
+                <a href="#contact" class="cta-button secondary">立即咨询</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <i class="fas fa-utensils"></i>
+                <p>精选烧烤食材</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">产品中心</h2>
+            <h3 class="section-subtitle">精选烧烤食材 · 源头工厂直供</h3>
+            <div class="products-grid" id="productsGrid">
+            </div>
         </div>
     </section>
 
@@ -43,42 +69,42 @@
             <h3 class="section-subtitle">八大金标准 · 才敢叫金标</h3>
             <div class="standards-grid">
                 <div class="standard-card">
-                    <div class="standard-icon">💧</div>
+                    <div class="standard-icon"><i class="fas fa-tint-slash"></i></div>
                     <h4>0保水</h4>
                     <p>拒绝注水肉，还原鲜肉口感</p>
                 </div>
                 <div class="standard-card">
-                    <div class="standard-icon">🥩</div>
+                    <div class="standard-icon"><i class="fas fa-dna"></i></div>
                     <h4>0合成</h4>
                     <p>拒绝病残肉、合成肉</p>
                 </div>
                 <div class="standard-card">
-                    <div class="standard-icon">👨‍🍳</div>
+                    <div class="standard-icon"><i class="fas fa-hand-sparkles"></i></div>
                     <h4>纯手工</h4>
                     <p>三提三压穿制工艺</p>
                 </div>
                 <div class="standard-card">
-                    <div class="standard-icon">❄️</div>
+                    <div class="standard-icon"><i class="fas fa-snowflake"></i></div>
                     <h4>速冻锁鲜</h4>
                     <p>真空锁鲜，解冻如现切</p>
                 </div>
                 <div class="standard-card">
-                    <div class="standard-icon">⚖️</div>
+                    <div class="standard-icon"><i class="fas fa-balance-scale"></i></div>
                     <h4>足量足克</h4>
                     <p>标准化生产，绝不短斤少两</p>
                 </div>
                 <div class="standard-card">
-                    <div class="standard-icon">🏔️</div>
+                    <div class="standard-icon"><i class="fas fa-mountain"></i></div>
                     <h4>地标食材</h4>
                     <p>南阳黄牛、内蒙羔羊直采</p>
                 </div>
                 <div class="standard-card">
-                    <div class="standard-icon">🏭</div>
+                    <div class="standard-icon"><i class="fas fa-industry"></i></div>
                     <h4>国际标准</h4>
                     <p>5S管理，国际规范车间</p>
                 </div>
                 <div class="standard-card">
-                    <div class="standard-icon">📈</div>
+                    <div class="standard-icon"><i class="fas fa-chart-line"></i></div>
                     <h4>动销赋能</h4>
                     <p>落地扶持，帮您卖货</p>
                 </div>
@@ -93,24 +119,47 @@
             <div class="factory-content">
                 <div class="factory-info">
                     <div class="factory-item">
+                        <div class="factory-icon"><i class="fas fa-users"></i></div>
                         <h4>规模化生产</h4>
                         <p>现有生产员工200多人，日产能充足，各类速冻调理肉制品远销全国。</p>
                     </div>
                     <div class="factory-item">
+                        <div class="factory-icon"><i class="fas fa-shield-alt"></i></div>
                         <h4>严格品控</h4>
                         <p>从源头把关，拒绝注水肉、病残肉、合成肉，确保每一串都安全健康。</p>
                     </div>
                     <div class="factory-item">
+                        <div class="factory-icon"><i class="fas fa-certificate"></i></div>
                         <h4>地理标志保护</h4>
                         <p>依托南阳黄牛国家地理标志保护产品优势，打造高品质牛肉串系列。</p>
                     </div>
                 </div>
-                <div class="factory-cta">
-                    <h4>深入了解工厂</h4>
-                    <p>想要获取最新产品报价单？我们提供专业的市场分析和运营建议，助您生意兴隆。</p>
-                    <p>留下联系方式，业务经理一对一服务。</p>
-                    <a href="#contact" class="cta-button">立即咨询合作</a>
+                <div class="factory-gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <i class="fas fa-warehouse"></i>
+                            <p>生产车间</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <i class="fas fa-box-open"></i>
+                            <p>产品展示</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <i class="fas fa-clipboard-check"></i>
+                            <p>质检流程</p>
+                        </div>
+                    </div>
                 </div>
+            </div>
+            <div class="factory-cta">
+                <h4>深入了解工厂</h4>
+                <p>想要获取最新产品报价单？我们提供专业的市场分析和运营建议，助您生意兴隆。</p>
+                <p>留下联系方式，业务经理一对一服务。</p>
+                <a href="#contact" class="cta-button">立即咨询合作</a>
             </div>
         </div>
     </section>
@@ -131,16 +180,24 @@
             <div class="contact-content">
                 <div class="contact-info">
                     <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
                         <h4>地址</h4>
                         <p>河南省南阳市宛城区茶庵乡茶庵新街7号</p>
                     </div>
                     <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
                         <h4>电话</h4>
                         <p>400-0377-506</p>
                     </div>
                     <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
                         <h4>邮箱</h4>
                         <p>business@chuanmengzhu.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <h4>工作时间</h4>
+                        <p>周一至周日 8:00-18:00</p>
                     </div>
                 </div>
                 <div class="contact-form">
@@ -158,9 +215,76 @@
         </div>
     </section>
 
+    <div class="shopping-cart" id="shoppingCart">
+        <div class="cart-header">
+            <h3>购物车</h3>
+            <button class="close-cart" onclick="toggleCart()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">购物车是空的</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>总计：</span>
+                <span class="total-price">¥0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">去结算</button>
+        </div>
+    </div>
+
+    <div class="chat-widget" id="chatWidget">
+        <button class="chat-toggle" onclick="toggleChat()">
+            <i class="fas fa-comments"></i>
+        </button>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <div class="chat-title">
+                    <i class="fas fa-robot"></i>
+                    <span>AI智能客服</span>
+                </div>
+                <button class="close-chat" onclick="toggleChat()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot">
+                    <div class="message-content">
+                        <p>您好！我是串盟主的AI客服助手。有什么可以帮助您的吗？</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="输入您的问题..." onkeypress="handleChatKeyPress(event)">
+                <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
     <footer>
         <div class="container">
-            <p>&copy; 2026 南阳金田良牧食品有限公司 版权所有 | 豫ICP备XXXXXXXX号</p>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>关于我们</h4>
+                    <p>串盟主专注烧烤食材，源头品质工厂，八大金标准，只做真材实料。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#products">产品中心</a></li>
+                        <li><a href="#standards">八大金标准</a></li>
+                        <li><a href="#factory">工厂实力</a></li>
+                        <li><a href="#contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <p><i class="fas fa-phone"></i> 400-0377-506</p>
+                    <p><i class="fas fa-envelope"></i> business@chuanmengzhu.com</p>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 南阳金田良牧食品有限公司 版权所有 | 豫ICP备XXXXXXXX号</p>
         </div>
     </footer>
 
